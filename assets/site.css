@@ -158,6 +158,11 @@ p {
     justify-self: center;
 }
 
+.presentation {
+    color: var(--accent);
+    font-weight: 700;
+}
+
 .actions {
     display: flex;
     gap: 12px;
